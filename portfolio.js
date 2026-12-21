@@ -187,15 +187,9 @@ document.addEventListener('DOMContentLoaded', () => {
                   { name: 'Canva', icon: '/Media/icons/canva-original.svg' },
                   { name: 'AutoCAD', icon: '/Media/icons/autocad.svg' },
                   { name: '3ds Max', icon: '/Media/icons/3dsmax.svg' }
-                ],
-                [
-                  { name: 'Gemini', icon: '/Media/icons/gemini.svg' },
-                  { name: 'ChatGPT', icon: '/Media/icons/openai.svg' },
-                  { name: 'Java', icon: '/Media/icons/java-original.svg' },
-                  { name: 'HTML', icon: '/Media/icons/html5-original.svg' }
                 ]
               ].map((block, bIdx) => `
-                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: ${bIdx < 2 ? '20px' : '0'};">
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: ${bIdx < 1 ? '20px' : '0'};">
                   ${block.map(sw => `
                     <div style="display: flex; align-items: center; gap: 10px; padding: 10px; background: #f9f9f9; border-radius: 8px; border: 1px solid #eaeaea; transition: all 0.3s;" class="hover-black-card">
                       <div style="display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; background: #fff; border-radius: 8px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
