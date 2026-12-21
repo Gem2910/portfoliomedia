@@ -704,6 +704,19 @@
           "/Media/images/projects/hoithao/hoithao_clip_3.mp4",
           "/Media/images/projects/hoithao/hoithao_clip_4.mp4"
         ]
+      },
+      {
+        "name": "CPC1-News",
+        "category": "NEWS / VIDEO",
+        "description": "Sản xuất bản tin truyền thông CPC1-News.",
+        "image": "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_1.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_2.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_3.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_4.mp4"
+        ]
       }
     ]
   },
