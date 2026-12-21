@@ -170,8 +170,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${cv.skills.map(s => `<li style="margin-bottom: 5px;">${s}</li>`).join('')}
               </ul>
             </div>
-          
-          
+
+          <!-- Software -->
+            <div style="margin-bottom: 30px;">
+              <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">MY SOFTWARE</h3>
+              <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                ${cv.software.map(sw => `
+                  <div style="display: flex; align-items: center; gap: 10px; padding: 10px; background: #f9f9f9; border-radius: 8px; border: 1px solid #eaeaea; transition: all 0.3s;" class="hover-black-card">
+                    <div style="display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; background: #fff; border-radius: 8px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
+                      <img src="${sw.icon || `/Media/icons/${sw.class}.png`}" style="width: 100%; height: 100%; object-fit: cover; padding: 4px;" alt="${sw.name}" />
+                    </div>
+                    <span style="font-size: 0.95rem; font-weight: 600; color: #111; word-break: break-word;">${sw.name}</span>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
 
         </div>
 
@@ -197,20 +210,7 @@ document.addEventListener('DOMContentLoaded', () => {
             `).join('')}
           </div>
             
-            <!-- Software on Right Column -->
-            <h2 class="section-title" style="text-align: left; margin-bottom: 30px; margin-top: 60px;"><span>My</span> Software</h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px;">
-              ${cv.software.map(sw => {
-                return `
-                  <div style="display: flex; align-items: center; gap: 15px; padding: 15px; background: #f9f9f9; border-radius: 10px; border: 1px solid #eaeaea; transition: all 0.3s;" class="hover-black-card">
-                    <div style="display: flex; align-items: center; justify-content: center; width: 50px; height: 50px; background: #fff; border-radius: 10px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
-                      <img src="${sw.icon || `/Media/icons/${sw.class}.png`}" style="width: 100%; height: 100%; object-fit: cover; padding: 6px;" alt="${sw.name}" />
-                    </div>
-                    <span style="font-size: 1.1rem; font-weight: 600; color: #111;">${sw.name}</span>
-                  </div>
-                `;
-              }).join('')}
-            </div>
+
 
           </div>
         </div>
