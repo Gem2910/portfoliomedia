@@ -492,6 +492,19 @@
         "description": "Ghi dấu 80 năm Quốc Khánh. Phim được thực hiện bởi những kẻ đam mê khung hình và lòng tự hào dân tộc."
       },
       {
+        "name": "TVC Landa Studio",
+        "category": "TVC / VIDEO",
+        "description": "Sản xuất TVC quảng cáo cho Landa Studio.",
+        "image": "/Media/images/projects/landa/landa_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/landa/landa_cover.jpg",
+          "/Media/images/projects/landa/landa_clip_1.mp4",
+          "/Media/images/projects/landa/landa_clip_2.mp4",
+          "/Media/images/projects/landa/landa_clip_3.mp4",
+          "/Media/images/projects/landa/landa_clip_4.mp4"
+        ]
+      },
+      {
         "name": "Giới thiệu sản phẩm Alpaka",
         "category": "PRODUCT / VIDEO",
         "description": "Quay dựng video giới thiệu sản phẩm thương hiệu Alpaka.",
@@ -533,6 +546,45 @@
         ]
       },
       {
+        "name": "CPC1-News",
+        "category": "NEWS / VIDEO",
+        "description": "Sản xuất bản tin truyền thông CPC1-News.",
+        "image": "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_1.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_2.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_3.mp4",
+          "/Media/images/projects/cpc1_news/cpc1_news_clip_4.mp4"
+        ]
+      },
+      {
+        "name": "17 năm CPC1 Hà Nội",
+        "category": "EVENT / VIDEO",
+        "description": "Sản xuất video kỷ niệm 17 năm Công ty Cổ phần Dược phẩm Trung ương CPC1 Hà Nội.",
+        "image": "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_1.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_2.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_3.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_4.mp4"
+        ]
+      },
+      {
+        "name": "Kỷ niệm 33 năm ABBank",
+        "category": "EVENT / VIDEO",
+        "description": "Sản xuất video sự kiện kỷ niệm 33 năm ngân hàng ABBank.",
+        "image": "/Media/images/projects/abbank/abbank_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/abbank/abbank_cover.jpg",
+          "/Media/images/projects/abbank/abbank_clip_1.mp4",
+          "/Media/images/projects/abbank/abbank_clip_2.mp4",
+          "/Media/images/projects/abbank/abbank_clip_3.mp4",
+          "/Media/images/projects/abbank/abbank_clip_4.mp4"
+        ]
+      },
+      {
         "name": "Kỷ niệm 20 năm Nhiệt điện Sơn Động",
         "category": "EVENT / VIDEO",
         "description": "Quay dựng video sự kiện kỷ niệm 20 năm Nhiệt điện Sơn Động.",
@@ -546,61 +598,17 @@
         ]
       },
       {
-        "name": "Phóng sự: Giữ hồn quê - Dựng kinh tế",
-        "category": "DOCUMENTARY / VIDEO",
-        "description": "Quay dựng phóng sự tài liệu tại Lạng Sơn.",
-        "image": "/Media/images/projects/langson/langson_cover.jpg",
+        "name": "Hội thảo quốc tế",
+        "category": "EVENT / VIDEO",
+        "description": "Quay dựng video sự kiện Hội thảo quốc tế.",
+        "image": "/Media/images/projects/hoithao/hoithao_cover.jpg",
         "gallery": [
-          "/Media/images/projects/langson/langson_cover.jpg",
-          "/Media/images/projects/langson/langson_clip.mp4",
-          "/Media/images/projects/langson/langson_clip_2.mp4",
-          "/Media/images/projects/langson/langson_clip_3.mp4",
-          "/Media/images/projects/langson/langson_clip_4.mp4"
+          "/Media/images/projects/hoithao/hoithao_cover.jpg",
+          "/Media/images/projects/hoithao/hoithao_clip_1.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_2.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_3.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_4.mp4"
         ]
-      },
-      {
-        "name": "Phóng sự: Truy xuất nguồn gốc, nâng tầm sản phẩm Bắc Ninh",
-        "category": "DOCUMENTARY / VIDEO",
-        "description": "Quay dựng phóng sự tài liệu tại Bắc Ninh.",
-        "image": "/Media/images/projects/bacninh/bacninh_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/bacninh/bacninh_cover.jpg",
-          "/Media/images/projects/bacninh/bacninh_clip.mp4",
-          "/Media/images/projects/bacninh/bacninh_clip_2.mp4",
-          "/Media/images/projects/bacninh/bacninh_clip_3.mp4",
-          "/Media/images/projects/bacninh/bacninh_clip_4.mp4"
-        ]
-      },
-      {
-        "name": "Visual LED Chào Tân Sinh Viên Đại học Xây dựng",
-        "category": "VISUAL LED / EVENT",
-        "description": "Thiết kế Visual LED (Back chính, Intro và 7 tiết mục văn nghệ) cho chương trình Chào Tân Sinh Viên Đại học Xây dựng.",
-        "image": "/Media/images/projects/dhxd/back_chinh_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/dhxd/back_chinh_cover.jpg",
-          "/Media/images/projects/dhxd/back_chinh_clip.mp4",
-          "/Media/images/projects/dhxd/intro_cover.jpg",
-          "/Media/images/projects/dhxd/intro_clip.mp4",
-          "/Media/images/projects/dhxd/vannghe_1_clip.mp4",
-          "/Media/images/projects/dhxd/vannghe_2_clip.mp4",
-          "/Media/images/projects/dhxd/vannghe_3_clip.mp4"
-        ]
-      },
-      {
-        "id": "p3",
-        "category": "Game Design",
-        "name": "WESTWORLD",
-        "client": "WESTWORLD",
-        "image": "/Media/images/projects/Ww/ww_1.webp",
-        "gallery": [
-          "/Media/images/projects/Ww/Ww_finaly.mp4",
-          "/Media/images/projects/Ww/ww_1.webp",
-          "/Media/images/projects/Ww/ww_2.webp",
-          "/Media/images/projects/Ww/ww_3.webp",
-          "/Media/images/projects/Ww/ww_4.webp",
-          "/Media/images/projects/Ww/ww_5.webp"
-        ],
-        "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
       },
       {
         "name": "Giải đấu Pickleball Action Now",
@@ -628,16 +636,31 @@
         ]
       },
       {
-        "name": "17 năm CPC1 Hà Nội",
-        "category": "EVENT / VIDEO",
-        "description": "Sản xuất video kỷ niệm 17 năm Công ty Cổ phần Dược phẩm Trung ương CPC1 Hà Nội.",
-        "image": "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
+        "name": "Visual LED Chào Tân Sinh Viên Đại học Xây dựng",
+        "category": "VISUAL LED / EVENT",
+        "description": "Thiết kế Visual LED (Back chính, Intro và 7 tiết mục văn nghệ) cho chương trình Chào Tân Sinh Viên Đại học Xây dựng.",
+        "image": "/Media/images/projects/dhxd/back_chinh_cover.jpg",
         "gallery": [
-          "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
-          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_1.mp4",
-          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_2.mp4",
-          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_3.mp4",
-          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_4.mp4"
+          "/Media/images/projects/dhxd/back_chinh_cover.jpg",
+          "/Media/images/projects/dhxd/back_chinh_clip.mp4",
+          "/Media/images/projects/dhxd/intro_cover.jpg",
+          "/Media/images/projects/dhxd/intro_clip.mp4",
+          "/Media/images/projects/dhxd/vannghe_1_clip.mp4",
+          "/Media/images/projects/dhxd/vannghe_2_clip.mp4",
+          "/Media/images/projects/dhxd/vannghe_3_clip.mp4"
+        ]
+      },
+      {
+        "name": "Phóng sự: Giữ hồn quê - Dựng kinh tế",
+        "category": "DOCUMENTARY / VIDEO",
+        "description": "Quay dựng phóng sự tài liệu tại Lạng Sơn.",
+        "image": "/Media/images/projects/langson/langson_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/langson/langson_cover.jpg",
+          "/Media/images/projects/langson/langson_clip.mp4",
+          "/Media/images/projects/langson/langson_clip_2.mp4",
+          "/Media/images/projects/langson/langson_clip_3.mp4",
+          "/Media/images/projects/langson/langson_clip_4.mp4"
         ]
       },
       {
@@ -654,29 +677,16 @@
         ]
       },
       {
-        "name": "Kỷ niệm 33 năm ABBank",
-        "category": "EVENT / VIDEO",
-        "description": "Sản xuất video sự kiện kỷ niệm 33 năm ngân hàng ABBank.",
-        "image": "/Media/images/projects/abbank/abbank_cover.jpg",
+        "name": "Phóng sự: Truy xuất nguồn gốc, nâng tầm sản phẩm Bắc Ninh",
+        "category": "DOCUMENTARY / VIDEO",
+        "description": "Quay dựng phóng sự tài liệu tại Bắc Ninh.",
+        "image": "/Media/images/projects/bacninh/bacninh_cover.jpg",
         "gallery": [
-          "/Media/images/projects/abbank/abbank_cover.jpg",
-          "/Media/images/projects/abbank/abbank_clip_1.mp4",
-          "/Media/images/projects/abbank/abbank_clip_2.mp4",
-          "/Media/images/projects/abbank/abbank_clip_3.mp4",
-          "/Media/images/projects/abbank/abbank_clip_4.mp4"
-        ]
-      },
-      {
-        "name": "TVC Landa Studio",
-        "category": "TVC / VIDEO",
-        "description": "Sản xuất TVC quảng cáo cho Landa Studio.",
-        "image": "/Media/images/projects/landa/landa_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/landa/landa_cover.jpg",
-          "/Media/images/projects/landa/landa_clip_1.mp4",
-          "/Media/images/projects/landa/landa_clip_2.mp4",
-          "/Media/images/projects/landa/landa_clip_3.mp4",
-          "/Media/images/projects/landa/landa_clip_4.mp4"
+          "/Media/images/projects/bacninh/bacninh_cover.jpg",
+          "/Media/images/projects/bacninh/bacninh_clip.mp4",
+          "/Media/images/projects/bacninh/bacninh_clip_2.mp4",
+          "/Media/images/projects/bacninh/bacninh_clip_3.mp4",
+          "/Media/images/projects/bacninh/bacninh_clip_4.mp4"
         ]
       },
       {
@@ -693,30 +703,20 @@
         ]
       },
       {
-        "name": "Hội thảo quốc tế",
-        "category": "EVENT / VIDEO",
-        "description": "Quay dựng video sự kiện Hội thảo quốc tế.",
-        "image": "/Media/images/projects/hoithao/hoithao_cover.jpg",
+        "id": "p3",
+        "category": "Game Design",
+        "name": "WESTWORLD",
+        "client": "WESTWORLD",
+        "image": "/Media/images/projects/Ww/ww_1.webp",
         "gallery": [
-          "/Media/images/projects/hoithao/hoithao_cover.jpg",
-          "/Media/images/projects/hoithao/hoithao_clip_1.mp4",
-          "/Media/images/projects/hoithao/hoithao_clip_2.mp4",
-          "/Media/images/projects/hoithao/hoithao_clip_3.mp4",
-          "/Media/images/projects/hoithao/hoithao_clip_4.mp4"
-        ]
-      },
-      {
-        "name": "CPC1-News",
-        "category": "NEWS / VIDEO",
-        "description": "Sản xuất bản tin truyền thông CPC1-News.",
-        "image": "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/cpc1_news/cpc1_news_cover.jpg",
-          "/Media/images/projects/cpc1_news/cpc1_news_clip_1.mp4",
-          "/Media/images/projects/cpc1_news/cpc1_news_clip_2.mp4",
-          "/Media/images/projects/cpc1_news/cpc1_news_clip_3.mp4",
-          "/Media/images/projects/cpc1_news/cpc1_news_clip_4.mp4"
-        ]
+          "/Media/images/projects/Ww/Ww_finaly.mp4",
+          "/Media/images/projects/Ww/ww_1.webp",
+          "/Media/images/projects/Ww/ww_2.webp",
+          "/Media/images/projects/Ww/ww_3.webp",
+          "/Media/images/projects/Ww/ww_4.webp",
+          "/Media/images/projects/Ww/ww_5.webp"
+        ],
+        "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
       },
       {
         "id": "p4",
