@@ -559,6 +559,16 @@
           "/Media/images/projects/sondong/sondong_cover.jpg",
           "/Media/images/projects/sondong/sondong_clip.mp4"
         ]
+      },
+      {
+        "name": "TVC giới thiệu CPC1",
+        "category": "TVC / VIDEO",
+        "description": "Xử lý hậu kỳ, cắt ghép và chỉnh màu TVC giới thiệu Công ty Cổ phần Dược phẩm Trung ương CPC1.",
+        "image": "/Media/images/projects/cpc1/cpc1_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1/cpc1_cover.jpg",
+          "/Media/images/projects/cpc1/cpc1_clip.mp4"
+        ]
       }
     ]
   },
