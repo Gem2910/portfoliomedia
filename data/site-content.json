@@ -691,6 +691,19 @@
           "/Media/images/projects/battrang/battrang_clip_3.mp4",
           "/Media/images/projects/battrang/battrang_clip_4.mp4"
         ]
+      },
+      {
+        "name": "Hội thảo quốc tế",
+        "category": "EVENT / VIDEO",
+        "description": "Quay dựng video sự kiện Hội thảo quốc tế.",
+        "image": "/Media/images/projects/hoithao/hoithao_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/hoithao/hoithao_cover.jpg",
+          "/Media/images/projects/hoithao/hoithao_clip_1.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_2.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_3.mp4",
+          "/Media/images/projects/hoithao/hoithao_clip_4.mp4"
+        ]
       }
     ]
   },
