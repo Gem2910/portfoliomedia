@@ -520,32 +520,6 @@
           "/Media/images/projects/Ww/ww_5.webp"
         ],
         "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
-      },
-      {
-        "id": "p5",
-        "name": "FARELLO",
-        "client": "Farello",
-        "category": "Catalogue Design",
-        "description": "Thiết kế Catalogue cho thương hiệu kính mắt Farello, thể hiện sự chuyên nghiệp, hiện đại và làm nổi bật các dòng sản phẩm cao cấp.",
-        "gallery": [
-          "/Media/images/projects/Farello/farello_cover.webp",
-          "/Media/images/projects/Farello/farello_logo.webp",
-          "/Media/images/projects/Farello/farello_mucluc.webp",
-          "/Media/images/projects/Farello/farello_price.webp",
-          "/Media/images/projects/Farello/farello_quote.webp"
-        ],
-        "image": "/Media/images/projects/Farello/farello_cover.webp"
-      },
-      {
-        "id": "p13",
-        "category": "Portfolio",
-        "name": "Portfolio Media",
-        "client": "A Thắng",
-        "description": " Service Package Photography",
-        "gallery": [
-          "/r2/file/movanweb%2Fuploads%2F1793095534095-io7rts.png"
-        ],
-        "image": "/r2/file/movanweb%2Fuploads%2F1793094072357-o3l65y.png"
       }
     ]
   },
