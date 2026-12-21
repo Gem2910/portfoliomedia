@@ -226,12 +226,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         <!-- RIGHT COLUMN -->
         <div class="about-text" style="flex: 2;">
-          <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">Mục tiêu nghề nghiệp</h2>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 20px; font-size: 1.8rem;">Mục tiêu nghề nghiệp</h2>
           <div style="font-size: 0.92rem; line-height: 1.8; color: #444; margin-bottom: 60px;">
             <p>${cv.intro2 || cv.intro}</p>
           </div>
 
-          <h2 class="section-title" style="text-align: left; margin-bottom: 30px;"><span>My</span> Experience</h2>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 20px; font-size: 1.8rem;">Kinh nghiệm làm việc</h2>
           <div style="display: flex; flex-direction: column; gap: 20px;">
             ${cv.experiences.map((exp) => `
               <div style="padding: 25px; border: 1px solid #000; border-radius: 8px; transition: all 0.3s;" class="hover-black-card">
