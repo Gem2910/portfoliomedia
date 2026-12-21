@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <!-- Education -->
           <div style="margin-bottom: 30px;">
-            <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">EDUCATION</h3>
+            <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">EDUCATION</h3>
             <div style="font-weight: 700; font-size: 0.92rem; margin-bottom: 5px;">${cv.education.school}</div>
             <div style="color: #666; font-size: 0.82rem; margin-bottom: 10px;">${cv.education.year}</div>
             <ul style="padding-left: 20px; line-height: 1.6; color: #444;">
@@ -165,7 +165,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <!-- Skills -->
             <div style="margin-bottom: 30px;">
-              <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">SKILLS</h3>
+              <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">SKILLS</h3>
               <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.86rem; color: #444; list-style-type: disc;">
                 ${cv.skills.map(s => `<li style="margin-bottom: 5px;">${s}</li>`).join('')}
               </ul>
@@ -173,7 +173,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <!-- Software -->
             <div style="margin-bottom: 30px;">
-              <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">PHẦN MỀM</h3>
+              <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">PHẦN MỀM</h3>
               ${[
                 {
                   title: 'Thành thạo',
