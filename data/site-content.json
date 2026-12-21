@@ -383,6 +383,36 @@
       ],
       "experiences": [
         {
+          "company": "FREELANCER VIDEO EDITING & DESIGN",
+          "period": "2023 - nay",
+          "tasks": [
+            "Quay dựng TVC, vlog, sự kiện, video doanh nghiệp.",
+            "Thiết kế ấn phẩm truyền thông, nhận diện thương hiệu theo yêu cầu khách hàng."
+          ]
+        },
+        {
+          "company": "CÔNG TY TNHH DỊCH VỤ TRUYỀN THÔNG VÀ GIÁO DỤC PHƯỢNG HOÀNG - CTV quay dựng",
+          "period": "09/2026 - 12/2026",
+          "tasks": [
+            "Kiểm tra hình ảnh, rà soát để đảm bảo đủ cảnh quay trước khi dựng.",
+            "Dựng video, chỉnh màu, làm motion graphics và hoàn thiện hậu kỳ."
+          ]
+        },
+        {
+          "company": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CPC1 - CTV dựng video",
+          "period": "08/2026 - 12/2026",
+          "tasks": [
+            "Cắt dựng, chỉnh màu video truyền thông"
+          ]
+        },
+        {
+          "company": "CÔNG AN PHƯỜNG BA ĐÌNH - CTV dựng video 3d",
+          "period": "07/2026 - 12/2026",
+          "tasks": [
+            "Dựng video 3D tuyên truyền, mô phỏng trực quan"
+          ]
+        },
+        {
           "company": "CINELAND - Nhân viên quay dựng & AC",
           "period": "06/2026 - 12/2026",
           "tasks": [
@@ -398,41 +428,11 @@
           ]
         },
         {
-          "company": "CÔNG AN PHƯỜNG BA ĐÌNH - CTV dựng video 3d",
-          "period": "07/2026 - 12/2026",
-          "tasks": [
-            "Dựng video 3D tuyên truyền, mô phỏng trực quan"
-          ]
-        },
-        {
-          "company": "CÔNG TY TNHH DỊCH VỤ TRUYỀN THÔNG VÀ GIÁO DỤC PHƯỢNG HOÀNG - CTV quay dựng",
-          "period": "09/2026 - 12/2026",
-          "tasks": [
-            "Kiểm tra hình ảnh, rà soát để đảm bảo đủ cảnh quay trước khi dựng.",
-            "Dựng video, chỉnh màu, làm motion graphics và hoàn thiện hậu kỳ."
-          ]
-        },
-        {
           "company": "TEAKMEDIA - CTV quay dựng",
           "period": "08/2024 - 06/2026",
           "tasks": [
             "Đi quay phim, chụp ảnh cho các dự án truyền thông.",
             "Đào tạo nhân sự mới về kỹ năng quay chụp."
-          ]
-        },
-        {
-          "company": "FREELANCER VIDEO EDITING & DESIGN",
-          "period": "2023 - nay",
-          "tasks": [
-            "Quay dựng TVC, vlog, sự kiện, video doanh nghiệp.",
-            "Thiết kế ấn phẩm truyền thông, nhận diện thương hiệu theo yêu cầu khách hàng."
-          ]
-        },
-        {
-          "company": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CPC1 - CTV dựng video",
-          "period": "08/2026 - 12/2026",
-          "tasks": [
-            "Cắt dựng, chỉnh màu video truyền thông"
           ]
         },
         {
