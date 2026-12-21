@@ -328,7 +328,7 @@
         "Quay TVC, phóng sự, sự kiện; set up máy và ánh sáng",
         "Dựng phim, chỉnh màu, motion graphics, video 3D",
         "Thiết kế ấn phẩm truyền thông",
-        "Làm việc nhóm"
+        "Kỹ năng phối hợp và làm việc nhóm"
       ],
       "software": [
         {
@@ -492,20 +492,58 @@
         "description": "Ghi dấu 80 năm Quốc Khánh. Phim được thực hiện bởi những kẻ đam mê khung hình và lòng tự hào dân tộc."
       },
       {
-        "id": "p3",
-        "category": "Game Design",
-        "name": "WESTWORLD",
-        "client": "WESTWORLD",
-        "image": "/Media/images/projects/Ww/ww_1.webp",
+        "name": "Giới thiệu sản phẩm Alpaka",
+        "category": "PRODUCT / VIDEO",
+        "description": "Quay dựng video giới thiệu sản phẩm thương hiệu Alpaka.",
+        "image": "/Media/images/projects/alpaka/alpaka_cover.jpg",
         "gallery": [
-          "/Media/images/projects/Ww/Ww_finaly.mp4",
-          "/Media/images/projects/Ww/ww_1.webp",
-          "/Media/images/projects/Ww/ww_2.webp",
-          "/Media/images/projects/Ww/ww_3.webp",
-          "/Media/images/projects/Ww/ww_4.webp",
-          "/Media/images/projects/Ww/ww_5.webp"
-        ],
-        "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
+          "/Media/images/projects/alpaka/alpaka_cover.jpg",
+          "/Media/images/projects/alpaka/alpaka_1_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_2_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_3_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_4_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_5_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_6_clip.mp4"
+        ]
+      },
+      {
+        "name": "TVC giới thiệu CPC1",
+        "category": "TVC / VIDEO",
+        "description": "Xử lý hậu kỳ, cắt ghép và chỉnh màu TVC giới thiệu Công ty Cổ phần Dược phẩm Trung ương CPC1.",
+        "image": "/Media/images/projects/cpc1/cpc1_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1/cpc1_cover.jpg",
+          "/Media/images/projects/cpc1/cpc1_clip.mp4",
+          "/Media/images/projects/cpc1/cpc1_clip_2.mp4",
+          "/Media/images/projects/cpc1/cpc1_clip_3.mp4",
+          "/Media/images/projects/cpc1/cpc1_clip_4.mp4"
+        ]
+      },
+      {
+        "name": "TVC Inbound Việt Nam",
+        "category": "TVC / VIDEO",
+        "description": "Quay dựng TVC quảng cáo cho Inbound Việt Nam.",
+        "image": "/Media/images/projects/inbound/inbound_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/inbound/inbound_cover.jpg",
+          "/Media/images/projects/inbound/inbound_clip.mp4",
+          "/Media/images/projects/inbound/inbound_clip_2.mp4",
+          "/Media/images/projects/inbound/inbound_clip_3.mp4",
+          "/Media/images/projects/inbound/inbound_clip_4.mp4"
+        ]
+      },
+      {
+        "name": "Kỷ niệm 20 năm Nhiệt điện Sơn Động",
+        "category": "EVENT / VIDEO",
+        "description": "Quay dựng video sự kiện kỷ niệm 20 năm Nhiệt điện Sơn Động.",
+        "image": "/Media/images/projects/sondong/sondong_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/sondong/sondong_cover.jpg",
+          "/Media/images/projects/sondong/sondong_clip.mp4",
+          "/Media/images/projects/sondong/sondong_clip_2.mp4",
+          "/Media/images/projects/sondong/sondong_clip_3.mp4",
+          "/Media/images/projects/sondong/sondong_clip_4.mp4"
+        ]
       },
       {
         "name": "Phóng sự Lạng Sơn",
@@ -533,32 +571,6 @@
         ]
       },
       {
-        "name": "Kỷ niệm 20 năm Nhiệt điện Sơn Động",
-        "category": "EVENT / VIDEO",
-        "description": "Quay dựng video sự kiện kỷ niệm 20 năm Nhiệt điện Sơn Động.",
-        "image": "/Media/images/projects/sondong/sondong_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/sondong/sondong_cover.jpg",
-          "/Media/images/projects/sondong/sondong_clip.mp4",
-          "/Media/images/projects/sondong/sondong_clip_2.mp4",
-          "/Media/images/projects/sondong/sondong_clip_3.mp4",
-          "/Media/images/projects/sondong/sondong_clip_4.mp4"
-        ]
-      },
-      {
-        "name": "TVC giới thiệu CPC1",
-        "category": "TVC / VIDEO",
-        "description": "Xử lý hậu kỳ, cắt ghép và chỉnh màu TVC giới thiệu Công ty Cổ phần Dược phẩm Trung ương CPC1.",
-        "image": "/Media/images/projects/cpc1/cpc1_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/cpc1/cpc1_cover.jpg",
-          "/Media/images/projects/cpc1/cpc1_clip.mp4",
-          "/Media/images/projects/cpc1/cpc1_clip_2.mp4",
-          "/Media/images/projects/cpc1/cpc1_clip_3.mp4",
-          "/Media/images/projects/cpc1/cpc1_clip_4.mp4"
-        ]
-      },
-      {
         "name": "Visual LED Chào Tân Sinh Viên Đại học Xây dựng",
         "category": "VISUAL LED / EVENT",
         "description": "Thiết kế Visual LED (Back chính, Intro và 7 tiết mục văn nghệ) cho chương trình Chào Tân Sinh Viên Đại học Xây dựng.",
@@ -574,6 +586,22 @@
         ]
       },
       {
+        "id": "p3",
+        "category": "Game Design",
+        "name": "WESTWORLD",
+        "client": "WESTWORLD",
+        "image": "/Media/images/projects/Ww/ww_1.webp",
+        "gallery": [
+          "/Media/images/projects/Ww/Ww_finaly.mp4",
+          "/Media/images/projects/Ww/ww_1.webp",
+          "/Media/images/projects/Ww/ww_2.webp",
+          "/Media/images/projects/Ww/ww_3.webp",
+          "/Media/images/projects/Ww/ww_4.webp",
+          "/Media/images/projects/Ww/ww_5.webp"
+        ],
+        "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
+      },
+      {
         "name": "Giải đấu Pickleball Action Now",
         "category": "EVENT / VIDEO",
         "description": "Quay dựng video highlight giải đấu Pickleball Action Now.",
@@ -587,19 +615,6 @@
         ]
       },
       {
-        "name": "TVC Inbound Việt Nam",
-        "category": "TVC / VIDEO",
-        "description": "Quay dựng TVC quảng cáo cho Inbound Việt Nam.",
-        "image": "/Media/images/projects/inbound/inbound_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/inbound/inbound_cover.jpg",
-          "/Media/images/projects/inbound/inbound_clip.mp4",
-          "/Media/images/projects/inbound/inbound_clip_2.mp4",
-          "/Media/images/projects/inbound/inbound_clip_3.mp4",
-          "/Media/images/projects/inbound/inbound_clip_4.mp4"
-        ]
-      },
-      {
         "name": "Intro giới thiệu Khoa Công nghệ Cơ điện, Điện tử TNUT",
         "category": "INTRO / VIDEO",
         "description": "Sản xuất video intro giới thiệu Khoa Công nghệ Cơ điện, Điện tử - Đại học Kỹ thuật Công nghiệp Thái Nguyên (TNUT).",
@@ -609,21 +624,6 @@
           "/Media/images/projects/codien_tnut/cd_1_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_2_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_3_clip.mp4"
-        ]
-      },
-      {
-        "name": "Giới thiệu sản phẩm Alpaka",
-        "category": "PRODUCT / VIDEO",
-        "description": "Quay dựng video giới thiệu sản phẩm thương hiệu Alpaka.",
-        "image": "/Media/images/projects/alpaka/alpaka_cover.jpg",
-        "gallery": [
-          "/Media/images/projects/alpaka/alpaka_cover.jpg",
-          "/Media/images/projects/alpaka/alpaka_1_clip.mp4",
-          "/Media/images/projects/alpaka/alpaka_2_clip.mp4",
-          "/Media/images/projects/alpaka/alpaka_3_clip.mp4",
-          "/Media/images/projects/alpaka/alpaka_4_clip.mp4",
-          "/Media/images/projects/alpaka/alpaka_5_clip.mp4",
-          "/Media/images/projects/alpaka/alpaka_6_clip.mp4"
         ]
       }
     ]
