@@ -592,7 +592,8 @@
           "/Media/images/projects/dhxd/intro_cover.jpg",
           "/Media/images/projects/dhxd/intro_clip.mp4",
           "/Media/images/projects/dhxd/vannghe_1_clip.mp4",
-          "/Media/images/projects/dhxd/vannghe_2_clip.mp4"
+          "/Media/images/projects/dhxd/vannghe_2_clip.mp4",
+          "/Media/images/projects/dhxd/vannghe_3_clip.mp4"
         ]
       },
       {
@@ -631,6 +632,21 @@
           "/Media/images/projects/codien_tnut/cd_1_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_2_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_3_clip.mp4"
+        ]
+      },
+      {
+        "name": "Giới thiệu sản phẩm Alpaka",
+        "category": "PRODUCT / VIDEO",
+        "description": "Quay dựng video giới thiệu sản phẩm thương hiệu Alpaka.",
+        "image": "/Media/images/projects/alpaka/alpaka_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/alpaka/alpaka_cover.jpg",
+          "/Media/images/projects/alpaka/alpaka_1_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_2_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_3_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_4_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_5_clip.mp4",
+          "/Media/images/projects/alpaka/alpaka_6_clip.mp4"
         ]
       }
     ]
