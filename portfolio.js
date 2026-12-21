@@ -221,7 +221,7 @@ document.addEventListener('DOMContentLoaded', () => {
                      const compName = parts[0];
                      const role = parts.slice(1).join(' - ');
                      return `
-                       <h4 style="font-size: clamp(0.9rem, 1.2vw, 1.05rem); font-weight: 700; margin: 0; font-family: inherit; color: #000;">${compName} (${exp.period})</h4>
+                       <h4 style="font-size: clamp(0.9rem, 1.2vw, 1.05rem); font-weight: 700; margin: 0; font-family: inherit; color: #000;">${compName} <span style="font-weight: 400;">(${exp.period})</span></h4>
                        ${role ? `<div style="font-weight: 700; font-size: 0.95rem; color: #222; margin-top: 4px;">${role}</div>` : ''}
                      `;
                    })()}
