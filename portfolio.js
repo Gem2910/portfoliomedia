@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ${cv.experiences.map((exp) => `
               <div style="padding: 25px; border: 1px solid #000; border-radius: 8px; transition: all 0.3s;" class="hover-black-card">
                  <div style="margin-bottom: 12px;">
-                   <h4 style="font-size: 1.25rem; font-weight: 700; margin: 0; font-family: inherit; color: #000;">${exp.company} (${exp.period})</h4>
+                   <h4 style="font-size: 1.02rem; font-weight: 700; margin: 0; font-family: inherit; color: #000;">${exp.company} (${exp.period})</h4>
                  </div>
                  <ul style="padding-left: 20px; line-height: 1.5; font-size: 0.86rem; list-style-type: disc;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 8px;">${t}</li>`).join('')}
