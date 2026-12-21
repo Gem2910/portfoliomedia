@@ -541,6 +541,16 @@
           "/Media/images/projects/bacninh/bacninh_cover.jpg",
           "/Media/images/projects/bacninh/bacninh_clip.mp4"
         ]
+      },
+      {
+        "name": "Kỷ niệm 20 năm Nhiệt điện Sơn Động",
+        "category": "EVENT / VIDEO",
+        "description": "Quay dựng video sự kiện kỷ niệm 20 năm Nhiệt điện Sơn Động.",
+        "image": "/Media/images/projects/sondong/sondong_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/sondong/sondong_cover.jpg",
+          "/Media/images/projects/sondong/sondong_clip.mp4"
+        ]
       }
     ]
   },
