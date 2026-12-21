@@ -264,10 +264,6 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderProjects(projects) {
     if (!projects || projects.length === 0 || !projectsList) return;
     window.CURRENT_PROJECTS = projects;
-    window.PROJECT_PAGE = window.PROJECT_PAGE || 1;
-    const perPage = 8;
-    const totalPages = Math.ceil(projects.length / perPage);
-    if (window.PROJECT_PAGE > totalPages) window.PROJECT_PAGE = 1;
 
     const renderMedia = (src, alt, objFit = "cover", posterSrc = "") => {
       if (!src) return '';
@@ -279,15 +275,12 @@ document.addEventListener('DOMContentLoaded', () => {
       return `<img src="${safeSrc}" style="width: 100%; height: 100%; object-fit: ${objFit}; display: block;" alt="${alt}" loading="lazy" />`;
     };
 
-    const startIdx = (window.PROJECT_PAGE - 1) * perPage;
-    const pageProjects = projects.slice(startIdx, startIdx + perPage);
-
-    const cardsHtml = pageProjects.map(proj => {
+    const cardsHtml = projects.map((proj, idx) => {
       const gal = proj.gallery || [];
       const firstImg = gal.find(s => s && !s.endsWith('.mp4')) || proj.image || '';
       const cover = gal.length > 0 ? gal[0] : (proj.image || "https://placehold.co/600x400?text=No+Image");
       return `
-        <div class="project-card" onclick="window.openProjectModal(${projects.indexOf(proj)})" style="cursor: pointer; background: #141414; border: 1px solid #2a2a2a; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s, border-color 0.25s;">
+        <div class="project-card" onclick="window.openProjectModal(${idx})" style="cursor: pointer; background: #141414; border: 1px solid #2a2a2a; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s, border-color 0.25s;">
           <div class="project-card-media" style="aspect-ratio: 16/10; width: 100%; overflow: hidden; background: #111;">
             ${renderMedia(cover, proj.name, "cover", firstImg)}
           </div>
@@ -299,30 +292,12 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }).join('');
 
-    let paginationHtml = '';
-    if (totalPages > 1) {
-      const btns = Array.from({ length: totalPages }, (_, idx) => {
-        const p = idx + 1;
-        const active = p === window.PROJECT_PAGE;
-        return `<button onclick="window.goProjectPage(${p})" style="padding: 8px 14px; border-radius: 6px; border: 1px solid ${active ? '#fff' : '#444'}; background: ${active ? '#fff' : 'transparent'}; color: ${active ? '#000' : '#fff'}; font-weight: 600; cursor: pointer;">${p}</button>`;
-      }).join('');
-      paginationHtml = `<div style="display: flex; justify-content: center; gap: 8px; margin-top: 32px; flex-wrap: wrap;">${btns}</div>`;
-    }
-
     projectsList.innerHTML = `
       <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;" class="projects-grid-8">
         ${cardsHtml}
       </div>
-      ${paginationHtml}
     `;
   }
-
-  window.goProjectPage = function(page) {
-    window.PROJECT_PAGE = page;
-    renderProjects(window.CURRENT_PROJECTS);
-    const sec = document.getElementById('sec-projects');
-    if (sec) sec.scrollIntoView({ behavior: 'smooth' });
-  };
 
   function renderContact(cv) {
     if (!cv || !contactInfo) return;
