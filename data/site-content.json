@@ -546,7 +546,7 @@
         ]
       },
       {
-        "name": "Phóng sự: Nâng tầm nông sản xứ Lạng",
+        "name": "Phóng sự: Giữ hồn quê - Dựng kinh tế",
         "category": "DOCUMENTARY / VIDEO",
         "description": "Quay dựng phóng sự tài liệu tại Lạng Sơn.",
         "image": "/Media/images/projects/langson/langson_cover.jpg",
@@ -638,6 +638,19 @@
           "/Media/images/projects/cpc1_17nam/cpc1_17_clip_2.mp4",
           "/Media/images/projects/cpc1_17nam/cpc1_17_clip_3.mp4",
           "/Media/images/projects/cpc1_17nam/cpc1_17_clip_4.mp4"
+        ]
+      },
+      {
+        "name": "Phóng sự: Nâng tầm nông sản xứ Lạng",
+        "category": "DOCUMENTARY / VIDEO",
+        "description": "Quay dựng phóng sự tài liệu Nâng tầm nông sản xứ Lạng.",
+        "image": "/Media/images/projects/nangtam_xulang/nangtam_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/nangtam_xulang/nangtam_cover.jpg",
+          "/Media/images/projects/nangtam_xulang/nangtam_clip_1.mp4",
+          "/Media/images/projects/nangtam_xulang/nangtam_clip_2.mp4",
+          "/Media/images/projects/nangtam_xulang/nangtam_clip_3.mp4",
+          "/Media/images/projects/nangtam_xulang/nangtam_clip_4.mp4"
         ]
       }
     ]
