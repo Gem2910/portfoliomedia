@@ -155,9 +155,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <!-- Education -->
           <div style="margin-bottom: 30px;">
-            <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">EDUCATION</h3>
-            <div style="font-weight: 700; font-size: 1.1rem; margin-bottom: 5px;">${cv.education.school}</div>
-            <div style="color: #666; font-size: 0.95rem; margin-bottom: 10px;">${cv.education.year}</div>
+            <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">EDUCATION</h3>
+            <div style="font-weight: 700; font-size: 0.92rem; margin-bottom: 5px;">${cv.education.school}</div>
+            <div style="color: #666; font-size: 0.82rem; margin-bottom: 10px;">${cv.education.year}</div>
             <ul style="padding-left: 20px; line-height: 1.6; color: #444;">
               ${cv.education.courses.map(c => `<li>${c}</li>`).join('')}
             </ul>
@@ -165,15 +165,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <!-- Skills -->
             <div style="margin-bottom: 30px;">
-              <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">SKILLS</h3>
-              <ul style="padding-left: 20px; line-height: 1.8; font-size: 1rem; color: #444; list-style-type: disc;">
+              <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">SKILLS</h3>
+              <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.86rem; color: #444; list-style-type: disc;">
                 ${cv.skills.map(s => `<li style="margin-bottom: 5px;">${s}</li>`).join('')}
               </ul>
             </div>
 
           <!-- Software -->
             <div style="margin-bottom: 30px;">
-              <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">PHẦN MỀM</h3>
+              <h3 style="font-size: 0.86rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">PHẦN MỀM</h3>
               ${[
                 {
                   title: 'Thành thạo',
@@ -207,14 +207,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
               ].map(group => `
                 <div style="margin-bottom: 14px;">
-                  <div style="font-size: 0.9rem; font-weight: 700; color: #555; margin-bottom: 8px; text-transform: uppercase;">${group.title}</div>
+                  <div style="font-size: 0.8rem; font-weight: 700; color: #555; margin-bottom: 8px; text-transform: uppercase;">${group.title}</div>
                   <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
                     ${group.items.map(sw => `
                       <div style="display: flex; align-items: center; gap: 10px; padding: 10px; background: #f9f9f9; border-radius: 8px; border: 1px solid #eaeaea; transition: all 0.3s;" class="hover-black-card">
                         <div style="display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; background: #fff; border-radius: 8px; overflow: hidden; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
                           <img src="${sw.icon}" style="width: 100%; height: 100%; object-fit: cover; padding: 4px;" alt="${sw.name}" />
                         </div>
-                        <span style="font-size: 0.95rem; font-weight: 600; color: #111; word-break: break-word;">${sw.name}</span>
+                        <span style="font-size: 0.82rem; font-weight: 600; color: #111; word-break: break-word;">${sw.name}</span>
                       </div>
                     `).join('')}
                   </div>
@@ -227,7 +227,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <!-- RIGHT COLUMN -->
         <div class="about-text" style="flex: 2;">
           <h2 class="section-title" style="text-align: left; margin-bottom: 30px;"><span>About</span> Me</h2>
-          <div style="font-size: 1.1rem; line-height: 1.8; color: #444; margin-bottom: 60px;">
+          <div style="font-size: 0.92rem; line-height: 1.8; color: #444; margin-bottom: 60px;">
             <p>${cv.intro2 || cv.intro}</p>
           </div>
 
@@ -236,10 +236,10 @@ document.addEventListener('DOMContentLoaded', () => {
             ${cv.experiences.map((exp) => `
               <div style="padding: 25px; border: 1px solid #000; border-radius: 8px; transition: all 0.3s;" class="hover-black-card">
                  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 15px;">
-                   <h4 style="font-size: 1.3rem; font-weight: 700; margin: 0; font-family: 'Space Grotesk', sans-serif; color: #000;">${exp.company}</h4>
-                   <span style="font-size: 0.9rem; font-weight: 600; color: #000;">${exp.period}</span>
+                   <h4 style="font-size: 1.05rem; font-weight: 700; margin: 0; font-family: 'Space Grotesk', sans-serif; color: #000;">${exp.company}</h4>
+                   <span style="font-size: 0.8rem; font-weight: 600; color: #000;">${exp.period}</span>
                  </div>
-                 <ul style="padding-left: 20px; line-height: 1.6;">
+                 <ul style="padding-left: 20px; line-height: 1.5; font-size: 0.86rem;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 8px;">${t}</li>`).join('')}
                  </ul>
               </div>
