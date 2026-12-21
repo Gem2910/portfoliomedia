@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <!-- RIGHT COLUMN -->
         <div class="about-text" style="flex: 2;">
           <h2 class="section-title" style="text-align: left; margin-bottom: 20px; font-size: 1.8rem;">Mục tiêu nghề nghiệp</h2>
-          <div style="font-size: 1.05rem; line-height: 1.8; color: #444; margin-bottom: 50px;">
+          <div style="font-size: 0.95rem; line-height: 1.8; color: #444; margin-bottom: 50px;">
             <p>${cv.intro2 || cv.intro}</p>
           </div>
 
