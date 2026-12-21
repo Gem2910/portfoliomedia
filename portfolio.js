@@ -216,10 +216,10 @@ document.addEventListener('DOMContentLoaded', () => {
             ${cv.experiences.map((exp) => `
               <div style="padding: 25px; border: 1px solid #000; border-radius: 8px; transition: all 0.3s;" class="hover-black-card">
                  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 15px;">
-                   <h4 style="font-size: 1.05rem; font-weight: 700; margin: 0; font-family: 'Space Grotesk', sans-serif; color: #000;">${exp.company}</h4>
+                   <h4 style="font-size: 1.25rem; font-weight: 700; margin: 0; font-family: 'Space Grotesk', sans-serif; color: #000;">${exp.company}</h4>
                    <span style="font-size: 0.8rem; font-weight: 600; color: #000;">${exp.period}</span>
                  </div>
-                 <ul style="padding-left: 20px; line-height: 1.5; font-size: 0.86rem;">
+                 <ul style="padding-left: 20px; line-height: 1.5; font-size: 0.86rem; list-style-type: disc;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 8px;">${t}</li>`).join('')}
                  </ul>
               </div>
