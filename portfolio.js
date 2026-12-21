@@ -212,9 +212,9 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <h2 class="section-title" style="text-align: left; margin-bottom: 20px; font-size: 1.8rem;">Kinh nghiệm làm việc</h2>
-          <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="display: flex; flex-direction: column; gap: 0;">
             ${cv.experiences.map((exp, idx) => `
-              <div style="padding: 25px 0; ${idx < cv.experiences.length - 1 ? 'border-bottom: 1px solid #e0e0e0;' : ''}">
+              <div style="padding: 16px 0; ${idx < cv.experiences.length - 1 ? 'border-bottom: 1px solid #e0e0e0;' : ''}">
                  <div style="margin-bottom: 8px;">
                    ${(() => {
                      const parts = exp.company.split(' - ');
