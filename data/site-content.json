@@ -507,7 +507,7 @@
         ]
       },
       {
-        "name": "TVC: 17 năm CPC1 Hà Nội",
+        "name": "TVC giới thiệu CPC1",
         "category": "TVC / VIDEO",
         "description": "Xử lý hậu kỳ, cắt ghép và chỉnh màu TVC giới thiệu Công ty Cổ phần Dược phẩm Trung ương CPC1.",
         "image": "/Media/images/projects/cpc1/cpc1_cover.jpg",
@@ -625,6 +625,19 @@
           "/Media/images/projects/codien_tnut/cd_1_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_2_clip.mp4",
           "/Media/images/projects/codien_tnut/cd_3_clip.mp4"
+        ]
+      },
+      {
+        "name": "17 năm CPC1 Hà Nội",
+        "category": "EVENT / VIDEO",
+        "description": "Sản xuất video kỷ niệm 17 năm Công ty Cổ phần Dược phẩm Trung ương CPC1 Hà Nội.",
+        "image": "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/cpc1_17nam/cpc1_17_cover.jpg",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_1.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_2.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_3.mp4",
+          "/Media/images/projects/cpc1_17nam/cpc1_17_clip_4.mp4"
         ]
       }
     ]
