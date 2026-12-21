@@ -733,6 +733,52 @@
           "/Media/images/projects/wallflower/wallflower_6.webp"
         ],
         "image": "/Media/images/projects/wallflower/wallflower_1.webp"
+      },
+      {
+        "id": "p7",
+        "category": "Catalog",
+        "name": "GIới thiệu doanh nghiệp",
+        "client": "CTY Tân Đại Dương",
+        "description": "Dự án Cty XNK",
+        "gallery": [
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 2.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 2_1.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 2_2.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 3.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 4.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 5.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 6.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy 7.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12 copy_1.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12.webp",
+          "/Media/images/projects/Cty XNK/Artboard 12_1.webp"
+        ],
+        "image": "/Media/images/projects/Cty XNK/Artboard 12 copy 2.webp"
+      },
+      {
+        "id": "p10",
+        "category": "Portfolio",
+        "name": "NHA KHOA",
+        "client": "Nha khoa",
+        "description": "Dự án Nha khoa",
+        "gallery": [
+          "/Media/images/projects/Nha khoa/b@2x.webp",
+          "/Media/images/projects/Nha khoa/bìa.webp",
+          "/Media/images/projects/Nha khoa/c@2x.webp",
+          "/Media/images/projects/Nha khoa/d@2x.webp",
+          "/Media/images/projects/Nha khoa/e@2x.webp",
+          "/Media/images/projects/Nha khoa/f@2x.webp",
+          "/Media/images/projects/Nha khoa/g@2x.webp",
+          "/Media/images/projects/Nha khoa/h@2x.webp",
+          "/Media/images/projects/Nha khoa/i@2x.webp",
+          "/Media/images/projects/Nha khoa/k@2x.webp",
+          "/Media/images/projects/Nha khoa/l@2x.webp",
+          "/Media/images/projects/Nha khoa/m@2x.webp",
+          "/Media/images/projects/Nha khoa/n@2x.webp",
+          "/Media/images/projects/Nha khoa/x@2x.webp"
+        ],
+        "image": "/Media/images/projects/Nha khoa/b@2x.webp"
       }
     ]
   },
