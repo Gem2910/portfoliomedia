@@ -149,6 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <h3 style="font-size: 1.2rem; margin-bottom: 15px; font-weight: 700; border-bottom: 2px solid #000; padding-bottom: 5px;">INFO</h3>
             <p style="margin-bottom: 10px;"><strong>DOB:</strong> ${cv.dob}</p>
             <p style="margin-bottom: 10px;"><strong>Phone:</strong> ${cv.phone}</p>
+            <p style="margin-bottom: 10px;"><strong>Địa chỉ:</strong> Kiến Hưng - Hà Đông</p>
             <p style="margin-bottom: 10px;"><strong>Email:</strong> ${cv.email}</p>
             <p style="margin-bottom: 10px;"><strong>Behance:</strong> <a href="${cv.behance}" target="_blank" style="color: #000;">${cv.behance}</a></p>
           </div>
