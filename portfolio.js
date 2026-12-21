@@ -218,7 +218,7 @@ document.addEventListener('DOMContentLoaded', () => {
                  <div style="margin-bottom: 8px;">
                    <h4 style="font-size: clamp(0.9rem, 1.2vw, 1.1rem); white-space: nowrap; font-weight: 700; margin: 0; font-family: inherit; color: #000;">- ${exp.company} (${exp.period})</h4>
                  </div>
-                 <ul style="padding-left: 48px; line-height: 1.5; font-size: 0.86rem; list-style-type: disc; margin: 0;">
+                 <ul style="padding-left: 48px; line-height: 1.6; font-size: 0.98rem; list-style-type: disc; margin: 0;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 5px;">${t}</li>`).join('')}
                  </ul>
               </div>
