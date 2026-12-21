@@ -383,14 +383,6 @@
       ],
       "experiences": [
         {
-          "company": "FREELANCER VIDEO EDITING & DESIGN",
-          "period": "2023 - nay",
-          "tasks": [
-            "Quay dựng TVC, vlog, sự kiện, video doanh nghiệp.",
-            "Thiết kế ấn phẩm truyền thông, nhận diện thương hiệu theo yêu cầu khách hàng."
-          ]
-        },
-        {
           "company": "CÔNG TY TNHH DỊCH VỤ TRUYỀN THÔNG VÀ GIÁO DỤC PHƯỢNG HOÀNG - CTV quay dựng",
           "period": "09/2026 - 12/2026",
           "tasks": [
@@ -441,6 +433,14 @@
           "tasks": [
             "Edit video, lên ý tưởng và viết kịch bản chi tiết.",
             "Thiết kế thumbnail bắt mắt, tăng tương tác trên mạng xã hội."
+          ]
+        },
+        {
+          "company": "FREELANCER VIDEO EDITING & DESIGN",
+          "period": "2023 - nay",
+          "tasks": [
+            "Quay dựng TVC, vlog, sự kiện, video doanh nghiệp.",
+            "Thiết kế ấn phẩm truyền thông, nhận diện thương hiệu theo yêu cầu khách hàng."
           ]
         }
       ],
