@@ -185,8 +185,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 [
                   { name: 'Illustrator', icon: '/Media/icons/illustrator-plain.svg' },
                   { name: 'Canva', icon: '/Media/icons/canva-original.svg' },
-                  { name: 'AutoCAD', icon: '/Media/icons/autocad.svg' },
-                  { name: '3ds Max', icon: '/Media/icons/3dsmax.svg' }
+                  { name: 'AutoCAD', icon: '/Media/icons/autocad.png' },
+                  { name: '3ds Max', icon: '/Media/icons/3dsmax.png' }
                 ]
               ].map((block, bIdx) => `
                 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: ${bIdx < 1 ? '20px' : '0'};">
