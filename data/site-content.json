@@ -581,6 +581,16 @@
           "/Media/images/projects/dhxd/intro_cover.jpg",
           "/Media/images/projects/dhxd/intro_clip.mp4"
         ]
+      },
+      {
+        "name": "Giải đấu Pickleball Action Now",
+        "category": "EVENT / VIDEO",
+        "description": "Quay dựng video highlight giải đấu Pickleball Action Now.",
+        "image": "/Media/images/projects/pickleball/pickleball_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/pickleball/pickleball_cover.jpg",
+          "/Media/images/projects/pickleball/pickleball_clip.mp4"
+        ]
       }
     ]
   },
