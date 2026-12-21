@@ -264,6 +264,10 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderProjects(projects) {
     if (!projects || projects.length === 0 || !projectsList) return;
     window.CURRENT_PROJECTS = projects;
+    window.PROJECT_PAGE = window.PROJECT_PAGE || 1;
+    const perPage = 8;
+    const totalPages = Math.ceil(projects.length / perPage);
+    if (window.PROJECT_PAGE > totalPages) window.PROJECT_PAGE = 1;
 
     const renderMedia = (src, alt, objFit = "cover", posterSrc = "") => {
       if (!src) return '';
@@ -275,94 +279,50 @@ document.addEventListener('DOMContentLoaded', () => {
       return `<img src="${safeSrc}" style="width: 100%; height: 100%; object-fit: ${objFit}; display: block;" alt="${alt}" loading="lazy" />`;
     };
 
-    if (window.SHOW_ALL_PROJECTS) {
-      projectsList.innerHTML = '<div class="all-projects-grid">' + projects.map(proj => {
-        const gal = proj.gallery || [];
-        const firstImg = gal.find(s => s && !s.endsWith('.mp4')) || proj.image || '';
-        let cover = gal.length > 0 ? gal[0] : (proj.image || "https://placehold.co/600x400?text=No+Image");
-        return `
-          <div class="project-card" onclick="window.openProjectModal(${projects.indexOf(proj)})">
-            <div class="project-card-media">
-              ${renderMedia(cover, proj.name, "cover", firstImg)}
-            </div>
-            <div class="project-card-content">
-              <h3 class="project-card-title">${proj.name}</h3>
-              ${proj.description ? `<p class="project-card-desc">${proj.description.length > 80 ? proj.description.substring(0, 80) + '...' : proj.description}</p>` : ''}
-            </div>
-          </div>
-        `;
-      }).join('') + '</div>';
-      return;
-    }
+    const startIdx = (window.PROJECT_PAGE - 1) * perPage;
+    const pageProjects = projects.slice(startIdx, startIdx + perPage);
 
-    const showcaseProjects = projects.slice(0, 5);
-    
-    projectsList.innerHTML = showcaseProjects.map((proj, i) => {
-      let isFirst = i === 0;
-      let maxImages = 6;
-      let placeholderUrl = isFirst ? "https://placehold.co/800x450/222222/666666?text=Image" : "https://placehold.co/400x500/222222/666666?text=Image";
-
-      let validGallery = (proj.gallery && proj.gallery.length > 0) ? proj.gallery.filter(Boolean) : (proj.image ? [proj.image] : []);
-      if (validGallery.length === 0) {
-         validGallery = Array(maxImages).fill(placeholderUrl);
-      }
-      const posterFallback = validGallery.find(s => s && !s.endsWith('.mp4')) || '';
-      let cols = 3;
-      let aspectRatio = isFirst ? '16/9' : '3/4';
-
-      let rowStyle = "align-items: flex-start; margin-bottom: 80px;";
-      let textColStyle = "flex: 0 0 25%; padding-right: 20px;";
-
-      let galleryWrapper = '';
-      let galleryHtml = '';
-
-      if (i === 1) { // Second project (A80)
-        cols = 2; 
-        galleryHtml = validGallery.slice(0, 4).map((imgSrc, idx) => `
-          <div style="aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; background: #111;">
-            ${renderMedia(imgSrc, proj.name + ' ' + (idx + 1), 'cover', posterFallback)}
-          </div>
-        `).join('');
-        galleryWrapper = `<div style="display: grid; grid-template-columns: repeat(${cols}, 1fr); gap: 15px; align-items: stretch;">${galleryHtml}</div>`;
-      } else if (i === 2 || i === 3 || i === 4) { // Westworld, Wallflower, Farello
-        cols = 6;
-        let fit = proj.name.includes("FARELLO") || proj.name.includes("WALLFLOWER") ? "contain" : "cover";
-        let bg = proj.name.includes("FARELLO") || proj.name.includes("WALLFLOWER") ? "#ffffff" : "#111";
-        let limit = Math.min(validGallery.length, 11);
-        for (let j = 0; j < limit; j++) {
-          const span = j < 2 ? 3 : 2;
-          galleryHtml += `
-            <div style="grid-column: span ${span}; border-radius: 8px; overflow: hidden; background: ${bg}; aspect-ratio: 4/3;">
-              ${renderMedia(validGallery[j], proj.name + ' ' + (j + 1), fit, posterFallback)}
-            </div>
-          `;
-        }
-        galleryWrapper = `<div style="display: grid; grid-template-columns: repeat(${cols}, 1fr); gap: 15px; align-items: stretch;">${galleryHtml}</div>`;
-      } else {
-        galleryHtml = validGallery.slice(0, maxImages).map(imgSrc => `
-          <div style="aspect-ratio: ${aspectRatio}; border-radius: 8px; overflow: hidden; background: #222;">
-            ${renderMedia(imgSrc, proj.name, 'cover', posterFallback)}
-          </div>
-        `).join('');
-        galleryWrapper = `<div style="display: grid; grid-template-columns: repeat(${cols}, 1fr); gap: 15px; align-items: start;">${galleryHtml}</div>`;
-      }
-
+    const cardsHtml = pageProjects.map(proj => {
+      const gal = proj.gallery || [];
+      const firstImg = gal.find(s => s && !s.endsWith('.mp4')) || proj.image || '';
+      const cover = gal.length > 0 ? gal[0] : (proj.image || "https://placehold.co/600x400?text=No+Image");
       return `
-        <div class="project-row" onclick="window.openProjectModal(${projects.indexOf(proj)})" style="cursor: pointer; ${rowStyle}">
-          <div class="proj-text-col" style="${textColStyle}">
-            <div class="proj-number">0${i + 1}</div>
-            <h3 class="proj-title">${proj.name}</h3>
-            ${proj.category ? `<span style="display: inline-block; padding: 4px 12px; border: 1px solid currentColor; border-radius: 20px; font-size: 0.8rem; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">${proj.category.replace('-', ' ')}</span>` : ''}
-            <p class="proj-desc">${proj.description || 'Dự án nổi bật của Nguyễn Lượng với phong cách thiết kế hiện đại và tối giản, tập trung vào trải nghiệm người dùng.'}</p>
-            <a href="#" class="proj-link">↗</a>
+        <div class="project-card" onclick="window.openProjectModal(${projects.indexOf(proj)})" style="cursor: pointer; background: #141414; border: 1px solid #2a2a2a; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s, border-color 0.25s;">
+          <div class="project-card-media" style="aspect-ratio: 16/10; width: 100%; overflow: hidden; background: #111;">
+            ${renderMedia(cover, proj.name, "cover", firstImg)}
           </div>
-          <div class="proj-img-col" style="flex: 1;">
-            ${galleryWrapper}
+          <div class="project-card-content" style="padding: 14px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+            <h3 class="project-card-title" style="font-size: 1rem; font-weight: 700; color: #fff; margin: 0 0 6px 0;">${proj.name}</h3>
+            ${proj.description ? `<p class="project-card-desc" style="font-size: 0.82rem; color: #aaa; margin: 0; line-height: 1.4;">${proj.description.length > 70 ? proj.description.substring(0, 70) + '...' : proj.description}</p>` : ''}
           </div>
         </div>
       `;
     }).join('');
+
+    let paginationHtml = '';
+    if (totalPages > 1) {
+      const btns = Array.from({ length: totalPages }, (_, idx) => {
+        const p = idx + 1;
+        const active = p === window.PROJECT_PAGE;
+        return `<button onclick="window.goProjectPage(${p})" style="padding: 8px 14px; border-radius: 6px; border: 1px solid ${active ? '#fff' : '#444'}; background: ${active ? '#fff' : 'transparent'}; color: ${active ? '#000' : '#fff'}; font-weight: 600; cursor: pointer;">${p}</button>`;
+      }).join('');
+      paginationHtml = `<div style="display: flex; justify-content: center; gap: 8px; margin-top: 32px; flex-wrap: wrap;">${btns}</div>`;
+    }
+
+    projectsList.innerHTML = `
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;" class="projects-grid-8">
+        ${cardsHtml}
+      </div>
+      ${paginationHtml}
+    `;
   }
+
+  window.goProjectPage = function(page) {
+    window.PROJECT_PAGE = page;
+    renderProjects(window.CURRENT_PROJECTS);
+    const sec = document.getElementById('sec-projects');
+    if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+  };
 
   function renderContact(cv) {
     if (!cv || !contactInfo) return;
