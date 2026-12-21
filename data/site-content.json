@@ -665,6 +665,19 @@
           "/Media/images/projects/abbank/abbank_clip_3.mp4",
           "/Media/images/projects/abbank/abbank_clip_4.mp4"
         ]
+      },
+      {
+        "name": "TVC Landa Studio",
+        "category": "TVC / VIDEO",
+        "description": "Sản xuất TVC quảng cáo cho Landa Studio.",
+        "image": "/Media/images/projects/landa/landa_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/landa/landa_cover.jpg",
+          "/Media/images/projects/landa/landa_clip_1.mp4",
+          "/Media/images/projects/landa/landa_clip_2.mp4",
+          "/Media/images/projects/landa/landa_clip_3.mp4",
+          "/Media/images/projects/landa/landa_clip_4.mp4"
+        ]
       }
     ]
   },
