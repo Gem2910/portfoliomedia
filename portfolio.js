@@ -216,7 +216,15 @@ document.addEventListener('DOMContentLoaded', () => {
             ${cv.experiences.map((exp, idx) => `
               <div style="padding: 25px 0; ${idx < cv.experiences.length - 1 ? 'border-bottom: 1px solid #e0e0e0;' : ''}">
                  <div style="margin-bottom: 8px;">
-                   <h4 style="font-size: clamp(0.9rem, 1.2vw, 1.1rem); white-space: nowrap; font-weight: 700; margin: 0; font-family: inherit; color: #000;">- ${exp.company} (${exp.period})</h4>
+                   ${(() => {
+                     const parts = exp.company.split(' - ');
+                     const compName = parts[0];
+                     const role = parts.slice(1).join(' - ');
+                     return `
+                       <h4 style="font-size: clamp(0.9rem, 1.2vw, 1.05rem); font-weight: 700; margin: 0; font-family: inherit; color: #000;">${compName} (${exp.period})</h4>
+                       ${role ? `<div style="font-weight: 700; font-size: 0.95rem; color: #222; margin-top: 4px;">${role}</div>` : ''}
+                     `;
+                   })()}
                  </div>
                  <ul style="padding-left: 48px; line-height: 1.6; font-size: 0.98rem; list-style-type: disc; margin: 0;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 5px;">${t}</li>`).join('')}
