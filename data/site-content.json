@@ -652,6 +652,19 @@
           "/Media/images/projects/nangtam_xulang/nangtam_clip_3.mp4",
           "/Media/images/projects/nangtam_xulang/nangtam_clip_4.mp4"
         ]
+      },
+      {
+        "name": "Kỷ niệm 33 năm ABBank",
+        "category": "EVENT / VIDEO",
+        "description": "Sản xuất video sự kiện kỷ niệm 33 năm ngân hàng ABBank.",
+        "image": "/Media/images/projects/abbank/abbank_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/abbank/abbank_cover.jpg",
+          "/Media/images/projects/abbank/abbank_clip_1.mp4",
+          "/Media/images/projects/abbank/abbank_clip_2.mp4",
+          "/Media/images/projects/abbank/abbank_clip_3.mp4",
+          "/Media/images/projects/abbank/abbank_clip_4.mp4"
+        ]
       }
     ]
   },
