@@ -591,6 +591,16 @@
           "/Media/images/projects/pickleball/pickleball_cover.jpg",
           "/Media/images/projects/pickleball/pickleball_clip.mp4"
         ]
+      },
+      {
+        "name": "TVC Inbound Việt Nam",
+        "category": "TVC / VIDEO",
+        "description": "Quay dựng TVC quảng cáo cho Inbound Việt Nam.",
+        "image": "/Media/images/projects/inbound/inbound_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/inbound/inbound_cover.jpg",
+          "/Media/images/projects/inbound/inbound_clip.mp4"
+        ]
       }
     ]
   },
