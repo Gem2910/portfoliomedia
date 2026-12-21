@@ -678,6 +678,19 @@
           "/Media/images/projects/landa/landa_clip_3.mp4",
           "/Media/images/projects/landa/landa_clip_4.mp4"
         ]
+      },
+      {
+        "name": "Phóng sự Bát Tràng",
+        "category": "DOCUMENTARY / VIDEO",
+        "description": "Quay dựng phóng sự tài liệu tại làng gốm Bát Tràng.",
+        "image": "/Media/images/projects/battrang/battrang_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/battrang/battrang_cover.jpg",
+          "/Media/images/projects/battrang/battrang_clip_1.mp4",
+          "/Media/images/projects/battrang/battrang_clip_2.mp4",
+          "/Media/images/projects/battrang/battrang_clip_3.mp4",
+          "/Media/images/projects/battrang/battrang_clip_4.mp4"
+        ]
       }
     ]
   },
