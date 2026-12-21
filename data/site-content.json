@@ -502,7 +502,7 @@
           "/Media/images/projects/A80/a80_4.webp",
           "/Media/images/projects/A80/a80_video.mp4",
           "/Media/images/projects/A80/a80_2.webp",
-          "https://drive.google.com/file/d/1ivUwHCGFqvii3myBnfA5RbeJgQp4tKpx/preview"
+          "/Media/images/projects/A80/a80_clip.mp4"
         ],
         "description": "Ghi dấu 80 năm Quốc Khánh. Phim được thực hiện bởi những kẻ đam mê khung hình và lòng tự hào dân tộc."
       },
@@ -521,6 +521,16 @@
           "/Media/images/projects/Ww/ww_5.webp"
         ],
         "description": "Thiết kế đồ hoạ Pixel Art, bối cảnh và sơ đồ quy trình cho tựa game Westworld."
+      },
+      {
+        "name": "Phóng sự Lạng Sơn",
+        "category": "DOCUMENTARY / VIDEO",
+        "description": "Quay dựng phóng sự tài liệu tại Lạng Sơn.",
+        "image": "/Media/images/projects/langson/langson_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/langson/langson_cover.jpg",
+          "/Media/images/projects/langson/langson_clip.mp4"
+        ]
       }
     ]
   },
