@@ -717,6 +717,22 @@
           "/Media/images/projects/cpc1_news/cpc1_news_clip_3.mp4",
           "/Media/images/projects/cpc1_news/cpc1_news_clip_4.mp4"
         ]
+      },
+      {
+        "id": "p4",
+        "name": "WALLFLOWER",
+        "client": "Wallflower",
+        "category": "Brand Identity",
+        "description": "Thiết kế bộ nhận diện thương hiệu Wallflower, mang phong cách nhẹ nhàng, tinh tế và hướng nội.",
+        "gallery": [
+          "/Media/images/projects/wallflower/wallflower_1.webp",
+          "/Media/images/projects/wallflower/wallflower_2.webp",
+          "/Media/images/projects/wallflower/wallflower_3.webp",
+          "/Media/images/projects/wallflower/wallflower_4.webp",
+          "/Media/images/projects/wallflower/wallflower_5.webp",
+          "/Media/images/projects/wallflower/wallflower_6.webp"
+        ],
+        "image": "/Media/images/projects/wallflower/wallflower_1.webp"
       }
     ]
   },
