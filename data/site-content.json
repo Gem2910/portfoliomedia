@@ -395,8 +395,8 @@
           "company": "Cineland",
           "period": "06/2026 - nay",
           "tasks": [
-            "Chức danh: Nhân viên quay dựng & AC.",
-        "Xây dựng hệ thống Web và phụ trách các vấn đề IT.",
+            "<b>Chức danh: Nhân viên quay dựng & AC.</b>",
+            "Xây dựng hệ thống Web và phụ trách các vấn đề IT.",
             "Xử lý hậu kỳ, đảm bảo chất lượng hình ảnh và âm thanh cho sản phẩm.",
             "Phụ trách set up kỹ thuật liên quan đến máy quay, ánh sáng và thiết bị tại hiện trường."
           ]
@@ -405,8 +405,8 @@
           "company": "Công ty cổ phần Công nghệ và Truyền thông VTC NETVIET",
           "period": "2025 - 2026",
           "tasks": [
-            "Chức danh: CTV Quay dựng.",
-        "Hỗ trợ quay phim, dựng phóng sự, tin tức và các chương trình truyền hình.",
+            "<b>Chức danh: CTV Quay dựng.</b>",
+            "Hỗ trợ quay phim, dựng phóng sự, tin tức và các chương trình truyền hình.",
             "Xử lý hậu kỳ, cắt ghép, chỉnh màu và đồng bộ âm thanh đạt chuẩn phát sóng."
           ]
         },
@@ -414,8 +414,8 @@
           "company": "Công an phường Ba Đình",
           "period": "2025 - 2026",
           "tasks": [
-            "Chức danh: CTV dựng video 3D.",
-        "Quay dựng video tuyên truyền, bản tin hoạt động và sự kiện tại địa phương.",
+            "<b>Chức danh: CTV dựng video 3D.</b>",
+            "Quay dựng video tuyên truyền, bản tin hoạt động và sự kiện tại địa phương.",
             "Biên tập nội dung hình ảnh, video ngắn phục vụ truyền thông cộng đồng."
           ]
         },
@@ -423,8 +423,8 @@
           "company": "CÔNG TY TNHH DỊCH VỤ TRUYỀN THÔNG VÀ GIÁO DỤC PHƯỢNG HOÀNG",
           "period": "2024 - 2025",
           "tasks": [
-            "Chức danh: CTV quay dựng.",
-        "Sản xuất, quay và dựng video bài giảng, khóa học và video truyền thông thương hiệu.",
+            "<b>Chức danh: CTV quay dựng.</b>",
+            "Sản xuất, quay và dựng video bài giảng, khóa học và video truyền thông thương hiệu.",
             "Thiết kế motion graphics, chèn hiệu ứng và tối ưu trải nghiệm thị giác cho học viên."
           ]
         },
@@ -432,6 +432,7 @@
           "company": "Teakmedia",
           "period": "08/2024 - 06/2026",
           "tasks": [
+            "<b>Chức danh: CTV quay dựng.</b>",
             "Lên ý tưởng kịch bản sáng tạo cho các dự án truyền thông.",
             "Trực tiếp tham gia vào quá trình quay phim và chụp ảnh sản phẩm/dự án.",
             "Hướng dẫn và đào tạo nhân sự mới về kỹ năng quay chụp cũng như tư duy hình ảnh."
@@ -441,6 +442,7 @@
           "company": "Mediatnut",
           "period": "2023 - 2024",
           "tasks": [
+            "<b>Chức danh: CTV quay dựng.</b>",
             "Quay dựng video ngắn (TikTok, Reels, Shorts) và video quảng cáo sản phẩm.",
             "Phối hợp với team content tối ưu nhịp dựng, âm thanh và giữ chân người xem."
           ]
@@ -449,6 +451,7 @@
           "company": "Sunny Media",
           "period": "12/2022 - 07/2023",
           "tasks": [
+            "<b>Chức danh: Nhân viên quay dựng.</b>",
             "Đảm nhiệm vai trò Video Editor, chuyên cắt ghép và chỉnh sửa hậu kỳ video.",
             "Tham gia sáng tạo nội dung, lên ý tưởng và viết kịch bản chi tiết.",
             "Thiết kế hình ảnh thu nhỏ (Thumbnail) bắt mắt để tăng tỷ lệ tương tác trên mạng xã hội."
