@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
     aboutSection.innerHTML = `
       <div class="about-split" style="align-items: flex-start; gap: 40px;">
         <!-- LEFT COLUMN -->
-        <div class="about-img" style="flex: 1; position: sticky; top: 100px; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
+        <div class="about-img" style="flex: 1; position: sticky; top: 100px; background: #fff; padding: 16px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.06);">
           
           <!-- Avatar -->
           <div class="about-illustration bg-placeholder" style="margin-bottom: 20px;">
