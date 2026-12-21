@@ -601,6 +601,18 @@
           "/Media/images/projects/inbound/inbound_cover.jpg",
           "/Media/images/projects/inbound/inbound_clip.mp4"
         ]
+      },
+      {
+        "name": "Intro giới thiệu Khoa Công nghệ Cơ điện, Điện tử TNUT",
+        "category": "INTRO / VIDEO",
+        "description": "Sản xuất video intro giới thiệu Khoa Công nghệ Cơ điện, Điện tử - Đại học Kỹ thuật Công nghiệp Thái Nguyên (TNUT).",
+        "image": "/Media/images/projects/codien_tnut/cd_cover.jpg",
+        "gallery": [
+          "/Media/images/projects/codien_tnut/cd_cover.jpg",
+          "/Media/images/projects/codien_tnut/cd_1_clip.mp4",
+          "/Media/images/projects/codien_tnut/cd_2_clip.mp4",
+          "/Media/images/projects/codien_tnut/cd_3_clip.mp4"
+        ]
       }
     ]
   },
