@@ -191,7 +191,7 @@
     "eyebrow": "Services",
     "title": "DICH VU",
     "description": "Movan Studio nhan cac du an can su ket hop giua thiet ke va ky thuat - tu website den he thong tu dong hoa va phan mem tuy chinh.",
-    "items": [
+    "tasks": [
       {
         "number": "01",
         "title": "Nhân viên quay dựng",
@@ -394,7 +394,7 @@
         {
           "company": "Cineland",
           "period": "06/2026 - nay",
-          "items": [
+          "tasks": [
             "Xây dựng hệ thống Web và phụ trách các vấn đề IT.",
             "Xử lý hậu kỳ, đảm bảo chất lượng hình ảnh và âm thanh cho sản phẩm.",
             "Phụ trách set up kỹ thuật liên quan đến máy quay, ánh sáng và thiết bị tại hiện trường."
@@ -403,7 +403,7 @@
         {
           "company": "CTV Đài VTC",
           "period": "2025 - 2026",
-          "items": [
+          "tasks": [
             "Hỗ trợ quay phim, dựng phóng sự, tin tức và các chương trình truyền hình.",
             "Xử lý hậu kỳ, cắt ghép, chỉnh màu và đồng bộ âm thanh đạt chuẩn phát sóng."
           ]
@@ -411,7 +411,7 @@
         {
           "company": "CTV Công an phường Ba Đình",
           "period": "2025 - 2026",
-          "items": [
+          "tasks": [
             "Quay dựng video tuyên truyền, bản tin hoạt động và sự kiện tại địa phương.",
             "Biên tập nội dung hình ảnh, video ngắn phục vụ truyền thông cộng đồng."
           ]
@@ -419,7 +419,7 @@
         {
           "company": "CÔNG TY TNHH DỊCH VỤ TRUYỀN THÔNG VÀ GIÁO DỤC PHƯỢNG HOÀNG",
           "period": "2024 - 2025",
-          "items": [
+          "tasks": [
             "Sản xuất, quay và dựng video bài giảng, khóa học và video truyền thông thương hiệu.",
             "Thiết kế motion graphics, chèn hiệu ứng và tối ưu trải nghiệm thị giác cho học viên."
           ]
@@ -427,7 +427,7 @@
         {
           "company": "Teakmedia",
           "period": "08/2024 - 06/2026",
-          "items": [
+          "tasks": [
             "Lên ý tưởng kịch bản sáng tạo cho các dự án truyền thông.",
             "Trực tiếp tham gia vào quá trình quay phim và chụp ảnh sản phẩm/dự án.",
             "Hướng dẫn và đào tạo nhân sự mới về kỹ năng quay chụp cũng như tư duy hình ảnh."
@@ -436,7 +436,7 @@
         {
           "company": "Mediatnut",
           "period": "2023 - 2024",
-          "items": [
+          "tasks": [
             "Quay dựng video ngắn (TikTok, Reels, Shorts) và video quảng cáo sản phẩm.",
             "Phối hợp với team content tối ưu nhịp dựng, âm thanh và giữ chân người xem."
           ]
@@ -444,7 +444,7 @@
         {
           "company": "Sunny Media",
           "period": "12/2022 - 07/2023",
-          "items": [
+          "tasks": [
             "Đảm nhiệm vai trò Video Editor, chuyên cắt ghép và chỉnh sửa hậu kỳ video.",
             "Tham gia sáng tạo nội dung, lên ý tưởng và viết kịch bản chi tiết.",
             "Thiết kế hình ảnh thu nhỏ (Thumbnail) bắt mắt để tăng tỷ lệ tương tác trên mạng xã hội."
@@ -453,7 +453,7 @@
         {
           "company": "Freelancer Video Editing",
           "period": "08/2022 - nay",
-          "items": [
+          "tasks": [
             "Nhận quay dựng trọn gói TVC, vlog, sự kiện, video giới thiệu doanh nghiệp và kênh TikTok/YouTube.",
             "Hậu kỳ chuyên sâu bằng Premiere Pro, After Effects và CapCut theo yêu cầu khách hàng."
           ]
