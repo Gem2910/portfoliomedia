@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           
           <!-- Name -->
-          <h2 style="font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 30px; line-height: 1.2;">Nguyễn Tất Lượng</h2>
+          <h2 style="font-family: inherit; font-size: 2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 30px; line-height: 1.2;">Nguyễn Tất Lượng</h2>
           
           <!-- Personal Info -->
           <div style="margin-bottom: 30px;">
@@ -216,7 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ${cv.experiences.map((exp) => `
               <div style="padding: 25px; border: 1px solid #000; border-radius: 8px; transition: all 0.3s;" class="hover-black-card">
                  <div style="margin-bottom: 12px;">
-                   <h4 style="font-size: 1.25rem; font-weight: 700; margin: 0; font-family: 'Space Grotesk', sans-serif; color: #000;">${exp.company} (${exp.period})</h4>
+                   <h4 style="font-size: 1.25rem; font-weight: 700; margin: 0; font-family: inherit; color: #000;">${exp.company} (${exp.period})</h4>
                  </div>
                  <ul style="padding-left: 20px; line-height: 1.5; font-size: 0.86rem; list-style-type: disc;">
                    ${exp.tasks.map(t => `<li style="margin-bottom: 8px;">${t}</li>`).join('')}
@@ -347,7 +347,7 @@ document.addEventListener('DOMContentLoaded', () => {
     el.innerHTML = `
     <div class="v2-container" style="padding: 50px 24px 28px;">
       <div style="text-align: center; padding-bottom: 36px; border-bottom: 1px solid #222;">
-        <div style="font-family: 'Space Grotesk', sans-serif; font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; color: #fff;">${brand}</div>
+        <div style="font-family: inherit; font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; color: #fff;">${brand}</div>
         ${tagline ? `<p style="color: #999; font-size: 0.98rem; max-width: 520px; margin: 0 auto 20px; line-height: 1.6;">${tagline}</p>` : ''}
         ${contactItems ? `<div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-size:0.9rem;margin-bottom:24px;">${contactItems}</div>` : ''}
         <div style="display: flex; justify-content: center; gap: 14px;">
